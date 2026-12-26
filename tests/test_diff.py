@@ -4,12 +4,7 @@
 so the repository root is put on sys.path explicitly.
 """
 
-import os
-import sys
-
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
-
-from diff import DiffType, FluxDiffer  # noqa: E402
+from diff import DiffType, FluxDiffer
 
 
 HALT = 0x00
